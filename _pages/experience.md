@@ -45,7 +45,7 @@ experience:
     company: >-
       Research Intern in State Key Laboratory of High-Performance Computing, NUDT, with <a href="https://scholar.google.com/citations?user=ClvGvccAAAAJ">Zhiliang Tian</a>.
     logo: "NUDT.png"
-    highlights: 
+    highlights:
       - Participate in the <a href="https://github.com/xinchen-jzx/GRACE">Controled-Text Generation (CTG) Project</a>, which leads to a paper accepted by <a href="https://aclanthology.org/2023.findings-acl.530/">ACL-Findings 2023</a>.
       - Participate in the <a href="https://github.com/xinchen-jzx/LLM-KnowledgeBoundary">Semi-Opened Question Answering Project</a>, which leads to a paper accepted by <a href="https://dl.acm.org/doi/10.5555/3737916.3740736">NeurIPS 2024</a>.
 ---
@@ -54,6 +54,7 @@ experience:
 
 {% capture contact_name %}{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{% endcapture %}
 {% assign contact_website = site.url | append: site.baseurl %}
+
 <dl class="cv-contact">
   <dt>Name</dt>
   <dd>{{ contact_name | normalize_whitespace | escape }}</dd>

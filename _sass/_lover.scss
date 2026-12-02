@@ -4,7 +4,7 @@
   top: 20px;
   right: 20px;
   z-index: 1000;
-  
+
   // Pull cord
   .lover-pull-cord {
     position: relative;
@@ -14,13 +14,13 @@
     margin-left: auto;
     margin-right: 10px;
     width: 40px;
-    
+
     &:hover {
       .cord-handle {
         transform: translateY(5px);
       }
     }
-    
+
     &.pulled {
       .cord-string {
         height: 50px;
@@ -29,21 +29,17 @@
         transform: translateY(20px);
       }
     }
-    
+
     .cord-string {
       width: 2px;
       height: 30px;
-      background: linear-gradient(to bottom, 
-        transparent 0%, 
-        #f4a261 20%, 
-        #f4a261 80%, 
-        transparent 100%);
+      background: linear-gradient(to bottom, transparent 0%, #f4a261 20%, #f4a261 80%, transparent 100%);
       margin: 0 auto;
       position: relative;
       transition: height 0.3s ease;
-      
+
       &::before {
-        content: '';
+        content: "";
         position: absolute;
         top: -5px;
         left: -4px;
@@ -53,7 +49,7 @@
         background-color: #f4a261;
       }
     }
-    
+
     .cord-handle {
       width: 40px;
       height: 40px;
@@ -65,14 +61,14 @@
       justify-content: center;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
       transition: all 0.3s ease;
-      
+
       .cord-icon {
         font-size: 1.2rem;
         animation: subtle-pulse 2s infinite;
       }
     }
   }
-  
+
   // Curtain effect
   .lover-curtain {
     position: absolute;
@@ -89,7 +85,7 @@
     transition: height 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     opacity: 0;
     visibility: hidden;
-    
+
     &.open {
       height: 150px;
       opacity: 1;
@@ -105,13 +101,13 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  
+
   .lover-container {
     display: flex;
     align-items: center;
     gap: 15px;
     margin-bottom: 12px;
-    
+
     .lover-card {
       width: 60px;
       height: 70px;
@@ -124,27 +120,27 @@
       overflow: hidden;
       position: relative;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-      
+
       .lover-photo {
         width: 100%;
         height: 100%;
         object-fit: cover;
         border-radius: 8px;
       }
-      
+
       .card-icon {
         font-size: 1.5rem;
         color: var(--global-text-color);
       }
     }
-    
+
     .lover-heart {
       font-size: 2rem;
       animation: heartbeat 1.5s infinite;
       color: #e76f51;
     }
   }
-  
+
   .lover-timer {
     font-size: 0.95rem;
     font-weight: 500;
@@ -167,7 +163,8 @@
 }
 
 @keyframes subtle-pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {
@@ -184,7 +181,7 @@ html[data-theme="dark"] {
         box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
       }
     }
-    
+
     .lover-curtain {
       box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
     }
@@ -196,26 +193,26 @@ html[data-theme="dark"] {
   .lover-curtain-container {
     right: 10px;
     top: 15px;
-    
+
     .lover-pull-cord {
       .cord-string {
         height: 25px;
       }
-      
+
       .cord-handle {
         width: 35px;
         height: 35px;
-        
+
         .cord-icon {
           font-size: 1rem;
         }
       }
     }
-    
+
     .lover-curtain {
       width: 250px;
       right: -10px;
-      
+
       &.open {
         height: 130px;
         opacity: 1;
@@ -223,31 +220,31 @@ html[data-theme="dark"] {
       }
     }
   }
-  
+
   .lover-display {
     padding: 15px 20px;
-    
+
     .lover-container {
       gap: 10px;
-      
+
       .lover-card {
         width: 45px;
         height: 55px;
-        
+
         .lover-photo {
           border-radius: 6px;
         }
-        
+
         .card-icon {
           font-size: 1.2rem;
         }
       }
-      
+
       .lover-heart {
         font-size: 1.5rem;
       }
     }
-    
+
     .lover-timer {
       font-size: 0.85rem;
     }
@@ -258,7 +255,7 @@ html[data-theme="dark"] {
   .lover-curtain-container {
     .lover-curtain {
       width: 220px;
-      
+
       &.open {
         height: 120px;
         opacity: 1;

@@ -73,7 +73,7 @@ layout: default
         <span class="cord-icon">❤️</span>
       </div>
     </div>
-    
+
     <!-- Curtain with Lover Display -->
     <div class="lover-curtain" id="lover-curtain">
       <div class="lover-display" id="lover-display">
@@ -102,29 +102,29 @@ layout: default
       </div>
     </div>
   </div>
-  
+
   <script>
     function updateLoverTimer() {
       const startDate = new Date('{{ page.lover_start_date }}');
       const now = new Date();
       const diff = now - startDate;
-      
+
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
       const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
       const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
       const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-      
+
       document.getElementById('lover-days').textContent = days;
       document.getElementById('lover-hours').textContent = hours;
       document.getElementById('lover-minutes').textContent = minutes;
       document.getElementById('lover-seconds').textContent = seconds;
     }
-    
+
     function toggleLoverDisplay() {
       const curtain = document.getElementById('lover-curtain');
       const cord = document.getElementById('lover-pull-cord');
       const isOpen = curtain.classList.contains('open');
-      
+
       if (isOpen) {
         curtain.classList.remove('open');
         cord.classList.remove('pulled');
@@ -135,14 +135,14 @@ layout: default
         localStorage.setItem('loverOpen', 'true');
       }
     }
-    
+
     // Check saved state
     const loverOpen = localStorage.getItem('loverOpen');
     if (loverOpen === 'true') {
       document.getElementById('lover-curtain').classList.add('open');
       document.getElementById('lover-pull-cord').classList.add('pulled');
     }
-    
+
     updateLoverTimer();
     setInterval(updateLoverTimer, 1000);
   </script>
