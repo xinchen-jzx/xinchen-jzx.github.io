@@ -20,7 +20,7 @@ education:
     logo: "NUDT.png"
 
 experience:
-  - date: "Nov. 2026 - present"
+  - date: "Dec. 2026 - present"
     company: >-
       Research Assistant in Hunyuan, Tencent (Qingyun Project), with <a href=""></a>.
     logo: "Tencent.png"
