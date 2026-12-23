@@ -22,10 +22,10 @@ education:
 experience:
   - date: "Dec. 2026 - present"
     company: >-
-      Research Assistant in Hunyuan, Tencent (Qingyun Project), with <a href=""></a>.
+      Research Assistant in Hunyuan, Tencent (Qingyun Project).
     logo: "Tencent.png"
     highlights:
-      - 'Lead the <a href=""> Project</a>.'
+      - 'Lead the <a href="">PTO-MegaKernel Project</a>.'
   - date: "Mar. 2026 - Nov. 2026"
     company: >-
       Research Assistant in Noah's Ark Lab, Huawei, with <a href="https://scholar.google.com/citations?user=PGlG6UUAAAAJ&hl=zh-CN">Zhongzhe Hu</a>.
